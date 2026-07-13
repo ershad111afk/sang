@@ -1,0 +1,1472 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Zarrin Stone | سنگ و سرامیک اصفهان</title>
+
+<meta name="description" content="تولیدکننده سنگ و سرامیک ساختمانی در اصفهان">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<style>
+
+:root{
+
+--primary:#0E2954;
+--secondary:#00A8A8;
+--gold:#D4AF37;
+--light:#F8F5EF;
+--dark:#111827;
+
+}
+
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+
+}
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+font-family:tahoma;
+background:#fff;
+color:#333;
+
+}
+
+.container{
+
+width:90%;
+max-width:1300px;
+margin:auto;
+
+}
+
+/* HEADER */
+
+header{
+
+position:fixed;
+top:0;
+width:100%;
+background:rgba(14,41,84,.92);
+backdrop-filter:blur(12px);
+z-index:999;
+
+}
+
+nav{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 0;
+
+}
+
+.logo{
+
+font-size:30px;
+font-weight:bold;
+color:var(--gold);
+
+}
+
+.menu{
+
+display:flex;
+list-style:none;
+gap:35px;
+
+}
+
+.menu a{
+
+text-decoration:none;
+color:white;
+transition:.3s;
+
+}
+
+.menu a:hover{
+
+color:var(--gold);
+
+}
+
+.btn{
+
+background:var(--gold);
+padding:12px 25px;
+border-radius:30px;
+text-decoration:none;
+color:black;
+font-weight:bold;
+
+}
+
+/* HERO */
+
+.hero{
+
+height:100vh;
+
+background:
+linear-gradient(rgba(14,41,84,.65),rgba(14,41,84,.65)),
+url("https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1600&q=80");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+align-items:center;
+
+color:white;
+
+}
+
+.hero h1{
+
+font-size:65px;
+margin-bottom:20px;
+
+}
+
+.hero span{
+
+color:var(--gold);
+
+}
+
+.hero p{
+
+max-width:600px;
+line-height:2;
+margin-bottom:30px;
+
+}
+
+.hero-buttons{
+
+display:flex;
+gap:20px;
+
+}
+
+.btn-outline{
+
+padding:12px 25px;
+
+border:2px solid white;
+
+border-radius:30px;
+
+text-decoration:none;
+
+color:white;
+
+transition:.3s;
+
+}
+
+.btn-outline:hover{
+
+background:white;
+color:#111;
+
+}
+
+/* SECTION */
+
+section{
+
+padding:90px 0;
+
+}
+
+.title{
+
+text-align:center;
+margin-bottom:50px;
+
+}
+
+.title h2{
+
+font-size:40px;
+color:var(--primary);
+
+}
+
+.title p{
+
+margin-top:15px;
+color:#666;
+
+}
+
+/* CATEGORY */
+
+.categories{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:25px;
+
+}
+
+.category{
+
+background:var(--light);
+
+padding:35px;
+
+text-align:center;
+
+border-radius:18px;
+
+transition:.35s;
+
+cursor:pointer;
+
+}
+
+.category:hover{
+
+transform:translateY(-8px);
+
+box-shadow:0 15px 35px rgba(0,0,0,.12);
+
+}
+
+.category h3{
+
+margin-top:20px;
+
+color:var(--primary);
+
+}
+
+/* PRODUCTS */
+
+.products{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+gap:30px;
+
+}
+
+.card{
+
+background:white;
+
+border-radius:18px;
+
+overflow:hidden;
+
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+transition:.35s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.card img{
+
+width:100%;
+height:230px;
+object-fit:cover;
+
+}
+
+.card-content{
+
+padding:20px;
+
+}
+
+.card h3{
+
+margin-bottom:10px;
+
+}
+
+.card p{
+
+color:#777;
+line-height:1.8;
+
+}
+
+.price{
+
+margin-top:15px;
+
+font-weight:bold;
+
+color:var(--gold);
+
+font-size:20px;
+
+}
+
+@media(max-width:768px){
+
+.menu{
+
+display:none;
+
+}
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+.hero-buttons{
+
+flex-direction:column;
+
+}
+
+}
+.categories-section{
+
+padding:120px 8%;
+background:#f8f5ef;
+
+}
+
+.categories{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:35px;
+
+margin-top:60px;
+
+}
+
+.stone-card{
+
+position:relative;
+
+height:420px;
+
+overflow:hidden;
+
+border-radius:22px;
+
+cursor:pointer;
+
+transform-style:preserve-3d;
+
+transition:.5s;
+
+box-shadow:0 15px 40px rgba(0,0,0,.15);
+
+background:#fff;
+
+}
+
+.stone-card img{
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+transition:.7s;
+
+}
+
+.stone-card:hover{
+
+transform:
+perspective(1200px)
+rotateY(8deg)
+rotateX(5deg)
+translateY(-15px);
+
+box-shadow:
+0 35px 70px rgba(0,0,0,.25);
+
+}
+
+.stone-card:hover img{
+
+transform:scale(1.12);
+
+}
+
+.overlay{
+
+position:absolute;
+
+left:0;
+right:0;
+bottom:0;
+
+padding:30px;
+
+background:
+linear-gradient(
+transparent,
+rgba(0,0,0,.88));
+
+color:white;
+
+transition:.4s;
+
+}
+
+.overlay h3{
+
+font-size:30px;
+
+margin-bottom:12px;
+
+}
+
+.overlay p{
+
+opacity:.85;
+
+margin-bottom:25px;
+
+}
+
+.overlay a{
+
+display:inline-block;
+
+padding:12px 25px;
+
+background:#D4AF37;
+
+color:#111;
+
+text-decoration:none;
+
+border-radius:30px;
+
+font-weight:bold;
+
+transition:.3s;
+
+}
+
+.overlay a:hover{
+
+background:white;
+
+}
+
+.shine{
+
+position:absolute;
+
+top:-100%;
+
+left:-120%;
+
+width:70%;
+
+height:220%;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(255,255,255,.5),
+
+transparent
+
+);
+
+transform:rotate(25deg);
+
+transition:1s;
+
+z-index:2;
+
+}
+
+.stone-card:hover .shine{
+
+left:180%;
+
+}
+.hero{
+
+height:100vh;
+
+position:relative;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+overflow:hidden;
+
+background:
+
+linear-gradient(rgba(9,24,49,.70),rgba(9,24,49,.75)),
+
+url("https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1800&q=80");
+
+background-size:cover;
+
+background-position:center;
+
+}
+
+.hero-overlay{
+
+position:absolute;
+
+inset:0;
+
+background:
+
+radial-gradient(circle at top right,
+
+rgba(212,175,55,.18),
+
+transparent 45%);
+
+}
+
+.hero-pattern{
+
+position:absolute;
+
+inset:0;
+
+opacity:.06;
+
+background-image:
+
+radial-gradient(#D4AF37 1px,transparent 1px);
+
+background-size:35px 35px;
+
+animation:patternMove 18s linear infinite;
+
+}
+
+.hero-content{
+
+position:relative;
+
+z-index:2;
+
+width:90%;
+
+max-width:800px;
+
+text-align:center;
+
+color:white;
+
+}
+
+.hero-badge{
+
+display:inline-block;
+
+padding:10px 18px;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(12px);
+
+border:1px solid rgba(255,255,255,.15);
+
+border-radius:30px;
+
+margin-bottom:30px;
+
+color:#D4AF37;
+
+}
+
+.hero h1{
+
+font-size:72px;
+
+line-height:1.2;
+
+margin-bottom:25px;
+
+font-weight:800;
+
+}
+
+.hero h1 span{
+
+color:#D4AF37;
+
+}
+
+.hero p{
+
+font-size:20px;
+
+line-height:2;
+
+color:#ddd;
+
+max-width:700px;
+
+margin:auto;
+
+margin-bottom:40px;
+
+}
+
+.hero-buttons{
+
+display:flex;
+
+justify-content:center;
+
+gap:20px;
+
+flex-wrap:wrap;
+
+}
+
+.btn-primary{
+
+background:#D4AF37;
+
+color:#111;
+
+padding:16px 38px;
+
+border-radius:50px;
+
+text-decoration:none;
+
+font-weight:bold;
+
+transition:.35s;
+
+}
+
+.btn-primary:hover{
+
+transform:translateY(-6px);
+
+box-shadow:0 15px 35px rgba(212,175,55,.35);
+
+}
+
+.btn-secondary{
+
+padding:16px 38px;
+
+border-radius:50px;
+
+border:2px solid white;
+
+text-decoration:none;
+
+color:white;
+
+transition:.35s;
+
+}
+
+.btn-secondary:hover{
+
+background:white;
+
+color:#111;
+
+}
+
+@keyframes patternMove{
+
+from{
+
+transform:translateY(0);
+
+}
+
+to{
+
+transform:translateY(35px);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+.hero p{
+
+font-size:17px;
+
+}
+
+}
+.gold-light{
+
+position:absolute;
+
+width:700px;
+height:700px;
+
+background:radial-gradient(circle,
+rgba(212,175,55,.35),
+transparent 70%);
+
+top:-250px;
+right:-180px;
+
+filter:blur(60px);
+
+animation:goldMove 8s ease-in-out infinite;
+
+pointer-events:none;
+
+}
+
+@keyframes goldMove{
+
+0%{
+
+transform:translate(0,0) scale(1);
+
+}
+
+50%{
+
+transform:translate(-120px,80px) scale(1.25);
+
+}
+
+100%{
+
+transform:translate(0,0) scale(1);
+
+}
+
+}
+#particles{
+
+position:absolute;
+
+inset:0;
+
+overflow:hidden;
+
+pointer-events:none;
+
+}
+
+.particle{
+
+position:absolute;
+
+width:5px;
+
+height:5px;
+
+background:#D4AF37;
+
+border-radius:50%;
+
+opacity:.8;
+
+animation:float 12s linear infinite;
+
+box-shadow:0 0 15px #D4AF37;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(120vh);
+
+opacity:0;
+
+}
+
+15%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120px);
+
+opacity:0;
+
+}
+
+}
+.stone3d{
+
+position:absolute;
+
+right:8%;
+
+bottom:8%;
+
+width:430px;
+
+perspective:1200px;
+
+animation:floatStone 5s ease-in-out infinite;
+
+}
+
+.stone3d img{
+
+width:100%;
+
+border-radius:25px;
+
+box-shadow:
+
+0 40px 70px rgba(0,0,0,.35);
+
+transition:.15s;
+
+transform-style:preserve-3d;
+
+}
+
+@keyframes floatStone{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-18px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+@media(max-width:992px){
+
+.stone3d{
+
+display:none;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">
+
+ZARRIN STONE
+
+</div>
+
+<ul class="menu">
+
+<li><a href="#">خانه</a></li>
+
+<li><a href="#">محصولات</a></li>
+
+<li><a href="#">درباره ما</a></li>
+
+<li><a href="#">پروژه‌ها</a></li>
+
+<li><a href="#">تماس</a></li>
+
+</ul>
+
+<a href="#" class="btn">
+
+کاتالوگ
+
+</a>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+
+    
+	<div class="gold-light"></div>
+	<div id="particles"></div>
+
+	<div class="hero-overlay"></div>
+
+    <div class="hero-pattern"></div>
+
+    <div class="hero-content">
+<div class="stone3d">
+
+<img src="https://1drv.ms/u/c/d7acaf696f11424f/IQCnoDBeuho1SrMfEn6IIrWnAZaYBMKHwSaYVxShVfgLQDQ?e=2TGMm9">
+
+</div>
+
+        <span class="hero-badge">
+            ✦ تولیدکننده سنگ و سرامیک اصفهان
+        </span>
+
+        <h1>
+            هنر سنگ،
+            <span>الهام گرفته از اصفهان</span>
+        </h1>
+
+        <p>
+
+            تولید انواع سنگ ساختمانی، تراورتن، مرمریت،
+            گرانیت و سرامیک با کیفیت صادراتی برای
+            پروژه‌های لوکس ایران و جهان.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#products" class="btn-primary">
+                مشاهده محصولات
+            </a>
+
+            <a href="#about" class="btn-secondary">
+                درباره کارخانه
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+<section>
+
+<div class="container">
+
+<div class="title">
+
+
+<section class="categories-section">
+
+<div class="section-title">
+
+<span>محصولات ما</span>
+
+<h2>دسته بندی محصولات</h2>
+
+<p>
+بهترین سنگ‌های ساختمانی با کیفیت صادراتی
+</p>
+
+</div>
+
+<div class="categories">
+
+<div class="stone-card">
+
+<div class="shine"></div>
+
+<img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800" alt="Travertine">
+
+<div class="overlay">
+
+<h3>تراورتن</h3>
+
+<p>مناسب نمای ساختمان</p>
+
+<a href="#">مشاهده</a>
+
+</div>
+
+</div>
+
+<div class="stone-card">
+
+<div class="shine"></div>
+
+<img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=800">
+
+<div class="overlay">
+
+<h3>مرمریت</h3>
+
+<p>لوکس و مدرن</p>
+
+<a href="#">مشاهده</a>
+
+</div>
+
+</div>
+
+<div class="stone-card">
+
+<div class="shine"></div>
+
+<img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800">
+
+<div class="overlay">
+
+<h3>گرانیت</h3>
+
+<p>مقاومت بالا</p>
+
+<a href="#">مشاهده</a>
+
+</div>
+
+</div>
+
+<div class="stone-card">
+
+<div class="shine"></div>
+
+<img src="https://images.unsplash.com/photo-1494526585095-c41746248156?w=800">
+
+<div class="overlay">
+
+<h3>سرامیک پرسلان</h3>
+
+<p>مناسب فضای داخلی</p>
+
+<a href="#">مشاهده</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about">
+
+<div class="container">
+
+<div class="title">
+
+<h2>
+
+درباره کارخانه
+
+</h2>
+
+<p>
+
+بیش از سه دهه تجربه در صنعت سنگ و سرامیک
+
+</p>
+
+</div>
+
+<div class="about">
+
+<div>
+
+<img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=80">
+
+</div>
+
+<div>
+
+<h2 style="color:#0E2954;margin-bottom:25px;">
+
+کیفیتی که ماندگار است
+
+</h2>
+
+<p style="line-height:2;color:#666;">
+
+کارخانه زرین استون با بهره‌گیری از تجهیزات مدرن،
+در زمینه تولید انواع سنگ ساختمانی، تراورتن،
+مرمریت، گرانیت و سرامیک فعالیت می‌کند.
+
+هدف ما ارائه محصولاتی با استاندارد جهانی
+برای پروژه‌های داخلی و صادراتی است.
+
+</p>
+
+<br>
+
+<a href="#" class="btn">
+
+مشاهده کاتالوگ
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= STATISTICS ================= -->
+
+<section style="background:#0E2954;color:white;">
+
+<div class="container">
+
+<div class="title">
+
+<h2 style="color:white;">
+
+افتخارات ما
+
+</h2>
+
+</div>
+
+<div class="categories">
+
+<div class="category" style="background:rgba(255,255,255,.08);color:white;">
+
+<h2 class="counter" data-target="30">
+
+0
+
+</h2>
+
+<p>
+
+سال تجربه
+
+</p>
+
+</div>
+
+<div class="category" style="background:rgba(255,255,255,.08);color:white;">
+
+<h2 class="counter" data-target="250">
+
+0
+
+</h2>
+
+<p>
+
+پروژه اجرا شده
+
+</p>
+
+</div>
+
+<div class="category" style="background:rgba(255,255,255,.08);color:white;">
+
+<h2 class="counter" data-target="18">
+
+0
+
+</h2>
+
+<p>
+
+کشور صادرات
+
+</p>
+
+</div>
+
+<div class="category" style="background:rgba(255,255,255,.08);color:white;">
+
+<h2 class="counter" data-target="500">
+
+0
+
+</h2>
+
+<p>
+
+محصول متنوع
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section>
+
+<div class="container">
+
+<div class="title">
+
+<h2>
+
+تماس با ما
+
+</h2>
+
+</div>
+
+<form class="contact-form">
+
+<input type="text" placeholder="نام">
+
+<input type="email" placeholder="ایمیل">
+
+<textarea placeholder="پیام شما"></textarea>
+
+<button class="btn">
+
+ارسال پیام
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer style="background:#101418;color:white;padding:60px 0;text-align:center;">
+
+<h2 style="color:#D4AF37;">
+
+ZARRIN STONE
+
+</h2>
+
+<br>
+
+<p>
+
+تولید کننده انواع سنگ ساختمانی و سرامیک
+
+</p>
+
+<br>
+
+<p>
+
+اصفهان - شهرک صنعتی محمودآباد
+
+</p>
+
+<br>
+
+<p>
+
+☎ 031-12345678
+
+</p>
+
+<br>
+
+<p>
+
+info@zarrinstone.com
+
+</p>
+
+<br>
+
+<p>
+
+© 2026 All Rights Reserved
+
+</p>
+
+</footer>
+
+<script>
+
+/* شمارنده */
+
+const counters=document.querySelectorAll(".counter");
+
+counters.forEach(counter=>{
+
+const update=()=>{
+
+const target=+counter.dataset.target;
+
+const value=+counter.innerText;
+
+const speed=Math.ceil(target/60);
+
+if(value<target){
+
+counter.innerText=value+speed;
+
+setTimeout(update,25);
+
+}else{
+
+counter.innerText=target+"+";
+
+}
+
+}
+
+update();
+
+});
+const cards=document.querySelectorAll(".stone-card");
+
+cards.forEach(card=>{
+
+card.addEventListener("mousemove",(e)=>{
+
+const rect=card.getBoundingClientRect();
+
+const x=e.clientX-rect.left;
+
+const y=e.clientY-rect.top;
+
+const rotateY=((x/rect.width)-0.5)*20;
+
+const rotateX=((y/rect.height)-0.5)*-20;
+
+card.style.transform=`
+
+perspective(1200px)
+
+rotateX(${rotateX}deg)
+
+rotateY(${rotateY}deg)
+
+translateY(-12px)
+
+`;
+
+});
+
+card.addEventListener("mouseleave",()=>{
+
+card.style.transform=
+
+"perspective(1200px) rotateX(0) rotateY(0)";
+
+});
+
+});
+const particles=document.getElementById("particles");
+
+for(let i=0;i<45;i++){
+
+const p=document.createElement("span");
+
+p.classList.add("particle");
+
+p.style.left=Math.random()*100+"%";
+
+p.style.animationDuration=
+
+8+Math.random()*10+"s";
+
+p.style.animationDelay=
+
+Math.random()*8+"s";
+
+p.style.width=
+
+2+Math.random()*5+"px";
+
+p.style.height=p.style.width;
+
+particles.appendChild(p);
+
+}
+const stone=document.querySelector(".stone3d img");
+
+document.addEventListener("mousemove",(e)=>{
+
+const x=(window.innerWidth/2-e.clientX)/35;
+
+const y=(window.innerHeight/2-e.clientY)/35;
+
+stone.style.transform=
+
+`rotateY(${x}deg)
+ rotateX(${-y}deg)`;
+
+});
+
+</script>
+
+
+</body>
+
+</html>
